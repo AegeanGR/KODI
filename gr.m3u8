@@ -40,8 +40,6 @@ https://livestar.siliconweb.com/starvod/star4/star4.m3u8
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="13" channel-id="mak.tv" tvg-id="mak.tv" tvg-name="MAK TV HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/makedoniatv.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",MAK TV HD
-#KODIPROP:inputstream=inputstream.ffmpeg
-#KODIPROP:http-reconnect=true
 https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
 
 #EXTINF:-1 tvg-chno="14" channel-id="action24" tvg-id="action24" tvg-name="Action 24 HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/action24.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",Action 24 HD
