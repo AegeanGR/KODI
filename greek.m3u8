@@ -15,7 +15,7 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8
 #EXTINF:-1 tvg-chno="4" channel-id="ertnews" tvg-id="ertnews" tvg-name="ERT NEWS HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/ERT.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ERT NEWS HD
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 
-#EXTINF:-1 tvg-chno="5" channel-id="ertworld" tvg-id="ertworld" tvg-name="ERT Cosmos HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/ertworld.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ERT Cosmos HD
+#EXTINF:-1 tvg-chno="5" channel-id="ertworld" tvg-id="ertworld" tvg-name="ERT Cosmos HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/ertcosmos.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ERT Cosmos HD
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
 
 #EXTINF:-1 tvg-chno="6" channel-id="vouli" tvg-id="vouli" tvg-name="ΒΟΥΛΗ ΤΗΛΕΟΡΑΣΗ HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/vouli.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ΒΟΥΛΗ ΤΗΛΕΟΡΑΣΗ HD
