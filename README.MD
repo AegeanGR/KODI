@@ -8,7 +8,7 @@ EPG (XMLTV): `https://raw.githubusercontent.com/skarveem/greek-iptv/main/epg.xml
 |  2  | ERT 2 HD                       | ![ERT 2 HD](https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/ERT2.png) |
 |  3  | ERT 3 HD                       | ![ERT 3 HD](https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/ERT3.png) |
 |  4  | ERT NEWS HD                    | ![ERT NEWS HD](https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/ERT.png) |
-|  5  | ERT Cosmos HD                  | ![ERT Cosmos HD](https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/ertworld.png) |
+|  5  | ERT Cosmos HD                  | ![ERT Cosmos HD](https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/ertcosmos.png) |
 |  6  | ΒΟΥΛΗ ΤΗΛΕΟΡΑΣΗ HD             | ![ΒΟΥΛΗ ΤΗΛΕΟΡΑΣΗ HD](https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/vouli.png) |
 |  7  | ALPHA HD                       | ![ALPHA HD](https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/alphahd.png) |
 |  8  | ANT1 HD                        | ![ANT1 HD](https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/gr/ant1.png) |
