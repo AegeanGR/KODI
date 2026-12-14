@@ -25,8 +25,7 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8
 https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="8" channel-id="ant1" tvg-id="ant1" tvg-name="ANT1 HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/ant1.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ANT1 HD
-#KODIPROP:inputstream=inputstream.adaptive
-https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
+https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-chno="9" channel-id="skai" tvg-id="skai" tvg-name="SKAI HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/skai.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",SKAI HD
 https://skai-live.siliconweb.com/media/cambria4/index.m3u8
@@ -41,7 +40,8 @@ https://livestar.siliconweb.com/starvod/star4/star4.m3u8
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 
 #EXTINF:-1 tvg-chno="13" channel-id="mak.tv" tvg-id="mak.tv" tvg-name="MAK TV HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/makedoniatv.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",MAK TV HD
-#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream=inputstream.ffmpeg
+#KODIPROP:http-reconnect=true
 https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
 
 #EXTINF:-1 tvg-chno="14" channel-id="action24" tvg-id="action24" tvg-name="Action 24 HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/action24.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",Action 24 HD
