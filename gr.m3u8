@@ -3,7 +3,7 @@
 # ==========================================
 # ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ (DIGEA & ΕΡΤ HD)
 # ==========================================
-#EXTINF:-1 tvg-chno="1" channel-id="ert1" tvg-id="ert1" tvg-name="ERT 1 HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/ERT1.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ERT 1 HD
+#EXTINF:-1 tvg-chno="1" channel-id="ert1" tvg-id="ert1" tvg-name="ERT 1 HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/ERT1.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ERT 1 HD1
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/default/index.m3u8|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-chno="2" channel-id="ert2" tvg-id="ert2" tvg-name="ERT 2 HD" tvg-logo="https://raw.githubusercontent.com/AegeanGR/KODI/main/Logo/ERT2.png" group-title="ΕΘΝΙΚΑ ΚΑΝΑΛΙΑ",ERT 2 HD
